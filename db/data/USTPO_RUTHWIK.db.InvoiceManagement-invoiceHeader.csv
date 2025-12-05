@@ -1,0 +1,4 @@
+invoiceId,referencePo_poId,referenceGr_grId,invoiceDate,postingDate,currency_code,totalAmount,taxAmount,finalTotalAmount,status,verifiedBy,VerifiedAt,postedBy,postedAt,createdAt,createdBy,modifiedAt,modifiedBy
+INV-001,PO-001,GR-001,2025-01-12,2025-01-13,INR,55000.00,9900.00,64900.00,Verified,Manager1,2025-01-13T09:00:00Z,Accountant1,2025-01-13T11:00:00Z,2025-01-12T10:00:00Z,Ruthwik,2025-01-13T12:00:00Z,Ruthwik
+INV-002,PO-002,GR-002,2025-01-15,2025-01-16,INR,30000.00,3600.00,33600.00,Posted,Manager2,2025-01-16T10:00:00Z,Accountant2,2025-01-16T12:00:00Z,2025-01-15T10:00:00Z,Ruthwik,2025-01-16T13:00:00Z,Ruthwik
+INV-003,PO-003,GR-003,2025-01-18,2025-01-19,INR,19600.00,3528.00,23128.00,Draft,,,"",,2025-01-18T09:00:00Z,Ruthwik,2025-01-18T09:30:00Z,Ruthwik

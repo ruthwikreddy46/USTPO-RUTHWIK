@@ -1,0 +1,5 @@
+poItemId,poId_poId,lineItemNo,material_materialId,description,quantity,UOM,price_PerUnit,discount,percentageGST,lineItemNetValue,openQuantity,poItemsStatus
+POI-001,PO-001,1,MAT-001,Steel Rod 10mm,50,KG,500.00,5,18,23750.00,50,Open
+POI-002,PO-001,2,MAT-002,Chemical X,30,LTR,1200.00,10,12,31680.00,30,Open
+POI-003,PO-002,1,MAT-003,Packing Service,10,EA,300.00,0,0,3000.00,10,Open
+POI-004,PO-003,1,MAT-001,Steel Rod 20mm,40,KG,500.00,2,18,19600.00,40,Open

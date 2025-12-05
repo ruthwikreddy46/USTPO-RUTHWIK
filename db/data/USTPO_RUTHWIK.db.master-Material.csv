@@ -1,0 +1,4 @@
+materialId,materialCode,materialName,materialDescription,materialType,materialPrice,materialStatus,percentageGST,materialUOM,createdAt,createdBy,modifiedAt,modifiedBy
+MAT-001,M001,Steel Rod,High quality steel rod,RawMaterial,500.00,Available,18,KG,2025-01-01T10:00:00Z,Ruthwik,2025-01-02T11:00:00Z,Ruthwik
+MAT-002,M002,Chemical X,Industrial grade chemical,RawMaterial,1200.00,Available,12,LTR,2025-01-03T10:00:00Z,Ruthwik,2025-01-03T12:00:00Z,Ruthwik
+MAT-003,M003,Packing Service,Packing labour charges,Service,300.00,Available,0,EA,2025-01-04T09:00:00Z,Ruthwik,2025-01-04T10:00:00Z,Ruthwik

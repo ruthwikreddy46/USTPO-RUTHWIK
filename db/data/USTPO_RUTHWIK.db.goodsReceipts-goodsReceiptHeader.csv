@@ -1,0 +1,4 @@
+grId,grNumber,poReference_poId,grDate,wareHouse_Location,status,createdAt,createdBy,modifiedAt,modifiedBy
+GR-001,5001,PO-001,2025-01-10,MainWH,Posted,2025-01-10T10:00:00Z,Ruthwik,2025-01-10T11:00:00Z,Ruthwik
+GR-002,5002,PO-002,2025-01-12,MainWH,Posted,2025-01-12T09:30:00Z,Ruthwik,2025-01-12T10:30:00Z,Ruthwik
+GR-003,5003,PO-003,2025-01-15,SecondaryWH,Draft,2025-01-15T08:30:00Z,Ruthwik,2025-01-15T09:00:00Z,Ruthwik

@@ -1,0 +1,4 @@
+poId,poNumber,vendor_vendorId,company,currency_code,documentDate,deliveryDate,poPaymentTerms,status,remarks,createdAt,createdBy,modifiedAt,modifiedBy
+PO-001,1001,VEND-001,UST India,INR,2025-01-05,2025-01-10,30,Draft,First order,2025-01-05T10:00:00Z,Ruthwik,2025-01-05T12:00:00Z,Ruthwik
+PO-002,1002,VEND-002,UST India,INR,2025-01-08,2025-01-15,60,Submitted,Urgent requirement,2025-01-08T10:00:00Z,Ruthwik,2025-01-08T11:00:00Z,Ruthwik
+PO-003,1003,VEND-003,UST India,INR,2025-01-10,2025-01-18,45,Approved,Approved by manager,2025-01-10T09:00:00Z,Ruthwik,2025-01-10T10:00:00Z,Ruthwik

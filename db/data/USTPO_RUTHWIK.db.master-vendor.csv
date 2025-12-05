@@ -1,0 +1,4 @@
+vendorId,vendorCode,vendor_FirstName,vendor_LastName,vendorAddress_street,vendorAddress_city,vendorAddress_state,vendorAddress_country,vendorAddress_zipCode,vendor_GSTNumber,vendor_contact,vendor_PaymentTerms,vendor_Email,vendor_PhoneNumber,vendor_Status,createdAt,createdBy,modifiedAt,modifiedBy
+VEND-001,V001,Ram,Kumar,10 MG Road,Bengaluru,Karnataka,IND,560001,29ABCDE1234F2Z5,9876543210,30,ram.kumar@example.com,9874563210,Active,2025-01-01T10:00:00Z,Ruthwik,2025-01-01T11:00:00Z,Ruthwik
+VEND-002,V002,Sita,Reddy,22 Jubilee Hills,Hyderabad,Telangana,IND,500033,36GHYTR9876L1M9,9123456780,60,sita.reddy@example.com,9988776655,Active,2025-01-02T10:00:00Z,Ruthwik,2025-01-02T11:00:00Z,Ruthwik
+VEND-003,V003,Rahul,Sharma,55 Connaught Place,Delhi,Delhi,IND,110001,07POIU1234Z9X8,9000012345,45,rahul.sharma@example.com,9090909090,Active,2025-01-03T09:00:00Z,Ruthwik,2025-01-03T10:00:00Z,Ruthwik

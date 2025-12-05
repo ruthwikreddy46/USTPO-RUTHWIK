@@ -1,0 +1,11 @@
+code,locale,name,descr
+USD,en,US Dollar,United States currency
+EUR,en,Euro,European Union currency
+INR,en,Indian Rupee,India's official currency
+GBP,en,Pound Sterling,United Kingdom currency
+JPY,en,Japanese Yen,Japan's official currency
+AUD,en,Australian Dollar,Australia currency
+CAD,en,Canadian Dollar,Canada currency
+CHF,en,Swiss Franc,Switzerland currency
+CNY,en,Chinese Yuan,China's official currency
+SGD,en,Singapore Dollar,Singapore currency

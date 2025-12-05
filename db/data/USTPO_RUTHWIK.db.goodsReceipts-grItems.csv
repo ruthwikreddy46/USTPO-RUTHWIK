@@ -1,0 +1,5 @@
+grItemId,grId_grId,poItemReference_poItemId,receivedQuantity,UOM,batchNumber,remarks
+GRI-001,GR-001,POI-001,50,KG,BT-001,Good condition
+GRI-002,GR-001,POI-002,30,LTR,BT-002,No leakage
+GRI-003,GR-002,POI-003,10,EA,BT-010,Service accepted
+GRI-004,GR-003,POI-004,40,KG,BT-015,Packed well
